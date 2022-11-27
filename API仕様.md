@@ -1,6 +1,8 @@
-# API使用
+# API仕様
 
-## /register-memory(POST)
+## /check-image-label(POST)
+
+- 画像認識してうつってる物のリストを返すAPI
 
 ### request(body)
 
@@ -13,29 +15,47 @@
 ### response(body)
 
 ```json
-{}
+{
+  "labels": ["hoge", "huga" "piyo"],
+  "imageUrl": "https://..."
+}
 ```
 
-## /get-memory(POST)
+## /memory(POST)
+
+- 思い出の画像とラベルを紐づけるAPI
 
 ### request(body)
 
 ```json
 {
-  "image": "base64 image ..."
+  "imageUrl": "https://...",
+  "label": "hoge"
+}
+
+### response
+
+
+```json
+{}
+```
+
+## /memory(GET)
+
+- ラベルから思い出の画像を取得するAPI
+
+### request(body)
+
+```json
+{
+  "label": "hoge"
 }
 ```
 
 ### response(body)
 
 ```json
-[
-  {
-    "imageUrl": "https://..."
-  },
-  {
-    "imageUrl": "https://..."
-  }
-  ...
-]
+{
+  "imageUrls": [ "https://...", "https://...", ...]
+}
 ```
