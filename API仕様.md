@@ -45,12 +45,10 @@
 
 - ラベルから思い出の画像を取得するAPI
 
-### request(body)
+### request(パスパラメータ)
 
-```json
-{
-  "label": "hoge"
-}
+```
+/memory/{label}
 ```
 
 ### response(body)
