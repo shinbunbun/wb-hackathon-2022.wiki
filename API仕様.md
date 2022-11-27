@@ -32,6 +32,7 @@
   "imageUrl": "https://...",
   "label": "hoge"
 }
+```
 
 ### response
 
